@@ -28,5 +28,7 @@ Welcome to the tec-1802 wiki!
 
 ## References
 
+https://en.wikipedia.org/wiki/COSMAC_ELF
+
 ## Iterate, new hypotheses or predictions
 
